@@ -1,4 +1,7 @@
 # Welcome to the wpfPainter wiki!
+
+[WPF painter](https://www.youtube.com/watch?v=cdy8YQRFBWI&feature=youtu.be)
+
 ## Introduction to WpfPainter
 This program demonstrates the fantastic ability of WPF technology, Most of this software animated controls.
 
@@ -39,3 +42,4 @@ Choosing color have to right-click the colored squares
 * If you want to clear the form, click the X button right click on the shape you want to delete.
 
 If you have suggestions for improvements comments are gladly accepted
+
