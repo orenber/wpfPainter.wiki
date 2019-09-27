@@ -10,7 +10,7 @@ You can save pictures and display them to animate shapes and draw freely
 * Pressing the button animating favorites
 * And pressing the button as 'painter' initialize the screen painter
 
-### ### Description   
+### Description   
 
 Painter software allows the user to draw pictures and shapes and animate them with the click of a button
 
